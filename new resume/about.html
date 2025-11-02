@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About ResumeForge - Professional Resume Builder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-gray-900">ResumeForge</h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link text-gray-600 hover:text-gray-900">Builder</a>
+                        <a href="templates.html" class="nav-link text-gray-600 hover:text-gray-900">Templates</a>
+                        <a href="help.html" class="nav-link text-gray-600 hover:text-gray-900">Help</a>
+                        <a href="about.html" class="nav-link text-gray-900 font-medium">About</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Start Building
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-r from-purple-600 to-blue-600 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-5xl font-bold text-white mb-6">About ResumeForge</h2>
+                <p class="text-purple-100 text-2xl max-w-4xl mx-auto leading-relaxed">
+                    Empowering professionals worldwide to create compelling resumes that open doors to career opportunities. 
+                    We're passionate about helping you tell your professional story with confidence and impact.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mission Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h3 class="text-3xl font-bold text-gray-900 mb-6">Our Mission</h3>
+                <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                    In today's competitive job market, your resume is your first impression. At ResumeForge, we believe that everyone deserves access to professional-quality resume creation tools that showcase their unique skills and experiences effectively.
+                </p>
+                <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                    Our mission is to democratize professional resume creation by providing intuitive, powerful, and accessible tools that help job seekers present their best selves to potential employers. We're committed to continuous innovation and user-centric design.
+                </p>
+                <div class="flex items-center space-x-4">
+                    <div class="text-center">
+                        <div class="stat-number">50K+</div>
+                        <p class="text-gray-600 font-medium">Resumes Created</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="stat-number">95%</div>
+                        <p class="text-gray-600 font-medium">Success Rate</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="stat-number">24/7</div>
+                        <p class="text-gray-600 font-medium">Available</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="resources/app-interface.png" alt="ResumeForge Interface" class="rounded-xl shadow-2xl">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-xl"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Why Choose ResumeForge?</h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We combine cutting-edge technology with professional design expertise to deliver exceptional resume building experience.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="feature-card bg-gray-50 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-4">AI-Powered Assistance</h4>
+                    <p class="text-gray-600">Our intelligent AI helps you craft compelling professional summaries and suggests improvements based on industry best practices.</p>
+                </div>
+                
+                <div class="feature-card bg-gray-50 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-4">Professional Templates</h4>
+                    <p class="text-gray-600">Choose from our curated collection of industry-specific templates, each designed by professional resume writers and graphic designers.</p>
+                </div>
+                
+                <div class="feature-card bg-gray-50 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-4">Real-Time Preview</h4>
+                    <p class="text-gray-600">See exactly how your resume looks as you build it. Our live preview ensures your resume looks perfect before you export.</p>
+                </div>
+                
+                <div class="feature-card bg-gray-50 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-4">ATS Optimized</h4>
+                    <p class="text-gray-600">All our templates are tested with major Applicant Tracking Systems to ensure your resume gets through automated screening successfully.</p>
+                </div>
+                
+                <div class="feature-card bg-gray-50 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-4">Multiple Export Options</h4>
+                    <p class="text-gray-600">Export your resume in PDF, DOCX, or TXT formats. Choose the format that works best for your job application needs.</p>
+                </div>
+                
+                <div class="feature-card bg-gray-50 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-4">Privacy First</h4>
+                    <p class="text-gray-600">Your data stays private and secure. All resume creation happens locally in your browser - we never store your personal information.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Team Section -->
+    <div class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Meet Our Team</h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    A passionate team of designers, developers, and career experts dedicated to your success.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">
+                        AS
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Alex Smith</h4>
+                    <p class="text-blue-600 font-medium mb-2">Founder & CEO</p>
+                    <p class="text-gray-600 text-sm">10+ years in recruitment and career coaching, passionate about helping professionals achieve their goals.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gradient-to-br from-green-400 to-green-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">
+                        MJ
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Maria Johnson</h4>
+                    <p class="text-green-600 font-medium mb-2">Lead Designer</p>
+                    <p class="text-gray-600 text-sm">Award-winning graphic designer specializing in professional branding and visual communication.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">
+                        DL
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">David Lee</h4>
+                    <p class="text-purple-600 font-medium mb-2">Tech Lead</p>
+                    <p class="text-gray-600 text-sm">Full-stack developer with expertise in building scalable web applications and user-friendly interfaces.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-24 h-24 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">
+                        SC
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-2">Sarah Chen</h4>
+                    <p class="text-yellow-600 font-medium mb-2">UX Researcher</p>
+                    <p class="text-gray-600 text-sm">User experience expert focused on creating intuitive and accessible design solutions for all users.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">What Our Users Say</h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Join thousands of professionals who have successfully landed their dream jobs with ResumeForge.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            JM
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-gray-900">Jessica Martinez</h5>
+                            <p class="text-gray-600 text-sm">Marketing Manager</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"ResumeForge helped me create a professional resume that got me interviews at my top choice companies. The AI summary feature was particularly helpful in crafting compelling content."</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            RT
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-gray-900">Robert Taylor</h5>
+                            <p class="text-gray-600 text-sm">Software Engineer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"The templates are modern and professional. I love how easy it is to customize everything. Landed my dream job at a tech startup within two weeks of using ResumeForge!"</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            EK
+                        </div>
+                        <div>
+                            <h5 class="font-semibold text-gray-900">Emily Kim</h5>
+                            <p class="text-gray-600 text-sm">Product Designer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"As a designer, I appreciate the attention to detail in the templates. The creative template perfectly showcased my portfolio while maintaining professionalism."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-gradient-to-r from-blue-600 to-purple-600 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-bold text-white mb-4">Ready to Build Your Professional Resume?</h3>
+            <p class="text-blue-100 text-xl mb-8 max-w-2xl mx-auto">
+                Join thousands of successful professionals who have used ResumeForge to land their dream jobs.
+            </p>
+            <a href="index.html" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors inline-block">
+                Start Building Your Resume
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center">
+                <p class="text-gray-600">&copy; 2024 ResumeForge. Crafted with care for your career success.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate elements on load
+            anime({
+                targets: '.feature-card',
+                opacity: [0, 1],
+                translateY: [30, 0],
+                delay: anime.stagger(100),
+                duration: 600,
+                easing: 'easeOutQuart'
+            });
+
+            // Animate stats
+            anime({
+                targets: '.stat-number',
+                innerHTML: [0, function(el) {
+                    const finalValue = el.textContent;
+                    return finalValue;
+                }],
+                duration: 2000,
+                delay: 500,
+                easing: 'easeOutQuart',
+                round: 1
+            });
+        });
+    </script>
+</body>
+</html>

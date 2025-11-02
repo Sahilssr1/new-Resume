@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Documentation - ResumeForge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .faq-item {
+            transition: all 0.3s ease;
+        }
+        
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-content.open {
+            max-height: 500px;
+        }
+        
+        .search-highlight {
+            background-color: #fef3c7;
+            padding: 0.125rem 0.25rem;
+            border-radius: 0.25rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-gray-900">ResumeForge</h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link text-gray-600 hover:text-gray-900">Builder</a>
+                        <a href="templates.html" class="nav-link text-gray-600 hover:text-gray-900">Templates</a>
+                        <a href="help.html" class="nav-link text-gray-900 font-medium">Help</a>
+                        <a href="about.html" class="nav-link text-gray-600 hover:text-gray-900">About</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                        Start Building
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-r from-green-600 to-blue-600 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-4xl font-bold text-white mb-4">Help & Documentation</h2>
+                <p class="text-green-100 text-xl max-w-3xl mx-auto">
+                    Everything you need to know about creating professional resumes with ResumeForge
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="max-w-2xl mx-auto">
+            <div class="relative">
+                <input type="text" id="searchInput" placeholder="Search for help topics..." 
+                       class="w-full px-4 py-3 pl-12 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                <svg class="absolute left-4 top-3.5 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Quick Start Guide -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Quick Start Guide</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Choose Your Template</h4>
+                                <p class="text-gray-600">Browse our template gallery and select a design that matches your industry and personal style. Each template is optimized for ATS systems and professional standards.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Fill in Your Information</h4>
+                                <p class="text-gray-600">Complete the basic information section with your contact details, then add your professional summary, work experience, education, and skills using our intuitive editor.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Customize and Preview</h4>
+                                <p class="text-gray-600">Adjust colors, fonts, and layout options. Use the live preview to see exactly how your resume will look. Make edits and see changes in real-time.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-gray-900 mb-2">Export and Apply</h4>
+                                <p class="text-gray-600">Download your resume in PDF, DOCX, or TXT format. Your resume is now ready to submit to job applications and share with potential employers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Documentation -->
+                <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Features Overview</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="border border-gray-200 rounded-lg p-6">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">AI Summary Generator</h4>
+                            <p class="text-gray-600 text-sm">Generate professional summaries using AI technology. Input job descriptions to create targeted summaries that match specific roles.</p>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg p-6">
+                            <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">LinkedIn Import</h4>
+                            <p class="text-gray-600 text-sm">Import your professional information directly from LinkedIn. Save time by automatically populating your resume with existing data.</p>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg p-6">
+                            <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Rich Text Editor</h4>
+                            <p class="text-gray-600 text-sm">Format your content with bold, italic, bullet points, and alignment options. Create professional-looking descriptions and summaries.</p>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg p-6">
+                            <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Profile Picture Upload</h4>
+                            <p class="text-gray-600 text-sm">Add a professional headshot to your resume with our easy drag-and-drop image upload feature.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tips and Best Practices -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Tips & Best Practices</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-blue-500 pl-6">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Keep It Concise</h4>
+                            <p class="text-gray-600">Aim for 1-2 pages maximum. Recruiters spend an average of 6 seconds scanning a resume, so make every word count.</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-green-500 pl-6">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Use Action Verbs</h4>
+                            <p class="text-gray-600">Start bullet points with strong action verbs like "achieved," "managed," "developed," "implemented" to showcase your impact.</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-purple-500 pl-6">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Quantify Achievements</h4>
+                            <p class="text-gray-600">Include numbers and percentages to demonstrate your impact. "Increased sales by 25%" is more powerful than "improved sales."</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-yellow-500 pl-6">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Tailor for Each Job</h4>
+                            <p class="text-gray-600">Customize your resume for each application by highlighting relevant skills and experience that match the job description.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Sidebar -->
+            <div class="lg:col-span-1">
+                <div class="bg-white rounded-xl shadow-lg p-6 sticky top-24">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h3>
+                    
+                    <div class="space-y-4">
+                        <div class="faq-item border border-gray-200 rounded-lg">
+                            <button class="faq-trigger w-full text-left p-4 font-medium text-gray-900 hover:bg-gray-50 flex items-center justify-between">
+                                <span>Is my data secure?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="faq-content px-4 pb-4">
+                                <p class="text-gray-600 text-sm">Yes, your data is stored locally in your browser and never transmitted to our servers. We respect your privacy and don't collect any personal information.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item border border-gray-200 rounded-lg">
+                            <button class="faq-trigger w-full text-left p-4 font-medium text-gray-900 hover:bg-gray-50 flex items-center justify-between">
+                                <span>Can I edit my resume later?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="faq-content px-4 pb-4">
+                                <p class="text-gray-600 text-sm">Absolutely! Your resume data is automatically saved in your browser. You can return anytime to continue editing or make updates.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item border border-gray-200 rounded-lg">
+                            <button class="faq-trigger w-full text-left p-4 font-medium text-gray-900 hover:bg-gray-50 flex items-center justify-between">
+                                <span>What formats can I export?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="faq-content px-4 pb-4">
+                                <p class="text-gray-600 text-sm">You can export your resume in PDF, DOCX, and TXT formats. PDF is recommended for most applications as it preserves formatting.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item border border-gray-200 rounded-lg">
+                            <button class="faq-trigger w-full text-left p-4 font-medium text-gray-900 hover:bg-gray-50 flex items-center justify-between">
+                                <span>Are the templates ATS-friendly?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="faq-content px-4 pb-4">
+                                <p class="text-gray-600 text-sm">Yes! All our templates are designed to be ATS-compatible with proper formatting, standard fonts, and clear structure that automated systems can read.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item border border-gray-200 rounded-lg">
+                            <button class="faq-trigger w-full text-left p-4 font-medium text-gray-900 hover:bg-gray-50 flex items-center justify-between">
+                                <span>How do I use the AI features?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="faq-content px-4 pb-4">
+                                <p class="text-gray-600 text-sm">Click the "Generate AI Summary" button in the summary section. You can optionally provide a job description to create a more targeted summary.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item border border-gray-200 rounded-lg">
+                            <button class="faq-trigger w-full text-left p-4 font-medium text-gray-900 hover:bg-gray-50 flex items-center justify-between">
+                                <span>Can I import from LinkedIn?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="faq-content px-4 pb-4">
+                                <p class="text-gray-600 text-sm">Yes! Use the LinkedIn import feature to automatically populate your resume with information from your LinkedIn profile. Just enter your profile URL.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center">
+                <p class="text-gray-600">&copy; 2024 ResumeForge. Crafted with care for your career success.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqTriggers = document.querySelectorAll('.faq-trigger');
+            
+            faqTriggers.forEach(trigger => {
+                trigger.addEventListener('click', function() {
+                    const faqItem = this.parentElement;
+                    const content = faqItem.querySelector('.faq-content');
+                    const arrow = this.querySelector('svg');
+                    
+                    if (content.classList.contains('open')) {
+                        content.classList.remove('open');
+                        arrow.style.transform = 'rotate(0deg)';
+                    } else {
+                        // Close all other FAQ items
+                        document.querySelectorAll('.faq-content').forEach(c => {
+                            c.classList.remove('open');
+                        });
+                        document.querySelectorAll('.faq-trigger svg').forEach(a => {
+                            a.style.transform = 'rotate(0deg)';
+                        });
+                        
+                        // Open current item
+                        content.classList.add('open');
+                        arrow.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+
+            // Search functionality
+            const searchInput = document.getElementById('searchInput');
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                
+                faqItems.forEach(item => {
+                    const question = item.querySelector('.faq-trigger span').textContent.toLowerCase();
+                    const answer = item.querySelector('.faq-content p').textContent.toLowerCase();
+                    
+                    if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                        item.style.display = 'block';
+                        
+                        // Highlight search terms
+                        if (searchTerm) {
+                            const content = item.querySelector('.faq-content p');
+                            const text = content.textContent;
+                            const regex = new RegExp(`(${searchTerm})`, 'gi');
+                            content.innerHTML = text.replace(regex, '<span class="search-highlight">$1</span>');
+                        }
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+
+            // Animate content on load
+            anime({
+                targets: '.bg-white',
+                opacity: [0, 1],
+                translateY: [20, 0],
+                delay: anime.stagger(200),
+                duration: 600,
+                easing: 'easeOutQuart'
+            });
+        });
+    </script>
+</body>
+</html>
